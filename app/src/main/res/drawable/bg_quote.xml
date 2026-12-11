@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Citation et réflexion : fond vert sauge très pâle avec une barre à gauche, comme une note en marge. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/sage_pale" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item
+        android:width="3dp"
+        android:gravity="start|fill_vertical">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/sage" />
+        </shape>
+    </item>
+</layer-list>

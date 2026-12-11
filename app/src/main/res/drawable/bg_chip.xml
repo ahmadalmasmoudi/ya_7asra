@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Étiquette d'émotion : vert sauge quand elle est choisie (state_checked). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/sage" />
+            <corners android:radius="20dp" />
+            <stroke android:width="1dp" android:color="@color/sage" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/paper_light" />
+            <corners android:radius="20dp" />
+            <stroke android:width="1dp" android:color="@color/beige" />
+        </shape>
+    </item>
+</selector>

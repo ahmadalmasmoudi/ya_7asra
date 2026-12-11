@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Couleur du texte d'une étiquette d'émotion : claire si elle est choisie, encre sinon. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/paper_light" android:state_checked="true" />
+    <item android:color="@color/ink" />
+</selector>

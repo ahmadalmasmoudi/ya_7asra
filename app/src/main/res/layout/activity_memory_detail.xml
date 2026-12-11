@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Consultation d'un souvenir : photos, texte d'origine en lecture seule,
+    réflexions ajoutées plus tard et leçons liées.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/paper"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- En-tête : retour, modifier, supprimer -->
+    <LinearLayout
+        style="@style/Ya7asra.Header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            style="@style/Ya7asra.HeaderButton"
+            android:contentDescription="@string/cd_back"
+            android:src="@drawable/ic_back" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnEdit"
+            style="@style/Ya7asra.HeaderButton"
+            android:contentDescription="@string/cd_edit"
+            android:src="@drawable/ic_pen" />
+
+        <ImageButton
+            android:id="@+id/btnDelete"
+            style="@style/Ya7asra.HeaderButton"
+            android:layout_marginStart="10dp"
+            android:contentDescription="@string/cd_delete"
+            android:src="@drawable/ic_delete" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/margin_screen"
+            android:paddingEnd="@dimen/margin_screen"
+            android:paddingBottom="@dimen/margin_large">
+
+            <!-- Bannière nostalgique (seulement pour un souvenir ancien) -->
+            <TextView
+                android:id="@+id/tvBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_banner"
+                android:fontFamily="serif"
+                android:lineSpacingExtra="4dp"
+                android:padding="16dp"
+                android:textColor="@color/ink"
+                android:textSize="15sp"
+                android:textStyle="italic"
+                android:visibility="gone" />
+
+            <!-- Photos -->
+            <HorizontalScrollView
+                android:id="@+id/photoScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-6dp"
+                android:layout_marginEnd="-6dp"
+                android:scrollbars="none"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:id="@+id/photoStrip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp" />
+            </HorizontalScrollView>
+
+            <!-- Date -->
+            <TextView
+                android:id="@+id/tvDetailDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.1"
+                android:textAllCaps="true"
+                android:textColor="@color/ink_soft"
+                android:textSize="@dimen/text_tiny" />
+
+            <!-- Titre et cœur -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvDetailTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="serif"
+                    android:textColor="@color/ink"
+                    android:textSize="@dimen/text_detail_title" />
+
+                <ImageView
+                    android:id="@+id/ivDetailImportant"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_marginStart="10dp"
+                    android:contentDescription="@string/cd_important"
+                    android:src="@drawable/ic_heart"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Catégorie · émotion -->
+            <TextView
+                android:id="@+id/tvDetailMeta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/sage_dark"
+                android:textSize="@dimen/text_small" />
+
+            <!-- Tags -->
+            <TextView
+                android:id="@+id/tvDetailTags"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/ink_soft"
+                android:textSize="@dimen/text_small"
+                android:visibility="gone" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="18dp"
+                android:background="@color/beige" />
+
+            <!-- Texte d'origine : jamais modifié par les réflexions -->
+            <TextView
+                style="@style/Ya7asra.SectionLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/detail_original_label" />
+
+            <TextView
+                android:id="@+id/tvDetailDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:lineSpacingExtra="6dp"
+                android:textColor="@color/ink"
+                android:textIsSelectable="true"
+                android:textSize="@dimen/text_reading" />
+
+            <TextView
+                android:id="@+id/tvWrittenOn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="end"
+                android:textColor="@color/ink_soft"
+                android:textSize="@dimen/text_tiny"
+                android:textStyle="italic" />
+
+            <!-- ===== Réflexions ===== -->
+            <TextView
+                style="@style/Ya7asra.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reflections_title" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="@string/reflections_note"
+                android:textColor="@color/ink_soft"
+                android:textSize="@dimen/text_small" />
+
+            <LinearLayout
+                android:id="@+id/reflectionContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/tvNoReflection"
+                style="@style/Ya7asra.Phrase"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="@string/reflections_empty"
+                android:textSize="@dimen/text_small" />
+
+            <EditText
+                android:id="@+id/etReflection"
+                style="@style/Ya7asra.Field"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:gravity="top|start"
+                android:hint="@string/hint_reflection"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="3"
+                android:textStyle="italic" />
+
+            <Button
+                android:id="@+id/btnAddReflection"
+                style="@style/Ya7asra.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="10dp"
+                android:text="@string/btn_add_reflection" />
+
+            <!-- ===== Leçons liées à ce souvenir ===== -->
+            <TextView
+                style="@style/Ya7asra.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lessons_from_memory_title" />
+
+            <LinearLayout
+                android:id="@+id/lessonContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="vertical" />
+
+            <EditText
+                android:id="@+id/etLesson"
+                style="@style/Ya7asra.Field"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="top|start"
+                android:hint="@string/hint_lesson"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="2" />
+
+            <Button
+                android:id="@+id/btnAddLesson"
+                style="@style/Ya7asra.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/ic_bookmark"
+                android:text="@string/btn_add_lesson" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

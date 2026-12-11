@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fond affiché à la place de la photo quand un souvenir n'en a pas (avec l'initiale du titre). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/sage_pale" />
+    <corners android:radius="10dp" />
+</shape>

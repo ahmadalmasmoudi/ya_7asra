@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Écran d'accueil : ouvrir l'application doit donner l'impression d'ouvrir un carnet.
+    ScrollView (défilement) > LinearLayout vertical (cours, chapitre 3 : les vues).
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/paper"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/margin_screen"
+        android:paddingTop="@dimen/margin_large"
+        android:paddingEnd="@dimen/margin_screen"
+        android:paddingBottom="@dimen/margin_large">
+
+        <!-- ===== Couverture du carnet (appui long : écrire son nom) ===== -->
+        <FrameLayout
+            android:id="@+id/notebookCover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_notebook_cover"
+            android:clickable="true"
+            android:focusable="true"
+            android:longClickable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="40dp"
+                android:paddingTop="28dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="30dp">
+
+                <TextView
+                    android:id="@+id/tvOwner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.12"
+                    android:text="@string/owner_unsigned"
+                    android:textAllCaps="true"
+                    android:textColor="@color/ink_soft"
+                    android:textSize="@dimen/text_tiny" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="serif"
+                    android:text="@string/app_name"
+                    android:textColor="@color/ink"
+                    android:textSize="@dimen/text_app_title" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:text="@string/app_name_arabic"
+                    android:textColor="@color/terracotta"
+                    android:textSize="@dimen/text_arabic_title" />
+
+                <!-- Petit trait décoratif -->
+                <View
+                    android:layout_width="40dp"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="14dp"
+                    android:background="@color/sage" />
+
+                <TextView
+                    style="@style/Ya7asra.Phrase"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_tagline" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- ===== Phrase du jour ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_large"
+            android:background="@drawable/bg_quote"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.12"
+                android:text="@string/daily_phrase_label"
+                android:textAllCaps="true"
+                android:textColor="@color/sage_dark"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvDailyPhrase"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="serif"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/ink"
+                android:textSize="16sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+
+        <!-- ===== Bouton principal ===== -->
+        <Button
+            android:id="@+id/btnWrite"
+            style="@style/Ya7asra.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_large"
+            android:drawableStart="@drawable/ic_pen"
+            android:text="@string/btn_write" />
+
+        <!-- ===== Tuiles de navigation ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-6dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginEnd="-6dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/tileTimeline"
+                style="@style/Ya7asra.Tile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <ImageView
+                    style="@style/Ya7asra.TileIcon"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_hourglass"
+                    android:tint="@color/sage_dark" />
+
+                <TextView
+                    style="@style/Ya7asra.TileTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_timeline" />
+
+                <TextView
+                    style="@style/Ya7asra.TileSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_timeline_sub" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tileCore"
+                style="@style/Ya7asra.Tile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <ImageView
+                    style="@style/Ya7asra.TileIcon"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_heart"
+                    android:tint="@color/terracotta" />
+
+                <TextView
+                    style="@style/Ya7asra.TileTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_core" />
+
+                <TextView
+                    style="@style/Ya7asra.TileSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_core_sub" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-6dp"
+            android:layout_marginEnd="-6dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/tileSearch"
+                style="@style/Ya7asra.Tile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <ImageView
+                    style="@style/Ya7asra.TileIcon"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_search"
+                    android:tint="@color/ink_soft" />
+
+                <TextView
+                    style="@style/Ya7asra.TileTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_search" />
+
+                <TextView
+                    style="@style/Ya7asra.TileSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_search_sub" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tileLessons"
+                style="@style/Ya7asra.Tile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <ImageView
+                    style="@style/Ya7asra.TileIcon"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_bookmark"
+                    android:tint="@color/sage_dark" />
+
+                <TextView
+                    style="@style/Ya7asra.TileTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_lessons" />
+
+                <TextView
+                    style="@style/Ya7asra.TileSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_lessons_sub" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tuile large : revisiter un souvenir -->
+        <LinearLayout
+            android:id="@+id/tileRevisit"
+            style="@style/Ya7asra.Tile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="0dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                style="@style/Ya7asra.TileIcon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_history"
+                android:tint="@color/terracotta" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:text="@string/tile_revisit"
+                    android:textColor="@color/ink"
+                    android:textSize="16sp" />
+
+                <TextView
+                    style="@style/Ya7asra.TileSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_revisit_sub" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ===== Souvenirs récents en Polaroïds ===== -->
+        <TextView
+            style="@style/Ya7asra.SectionLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/recent_title" />
+
+        <HorizontalScrollView
+            android:id="@+id/recentScroll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-10dp"
+            android:layout_marginEnd="-10dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/recentContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingTop="4dp"
+                android:paddingBottom="12dp" />
+        </HorizontalScrollView>
+
+        <!-- Affiché seulement quand le carnet est vide -->
+        <TextView
+            android:id="@+id/tvEmptyRecent"
+            style="@style/Ya7asra.Phrase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="@string/empty_memories"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

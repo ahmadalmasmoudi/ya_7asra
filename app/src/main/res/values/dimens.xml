@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Dimensions pour les téléphones (cours, chapitre 3 : dimens.xml).
+    dp pour les espacements, sp pour les textes.
+    Les tablettes utilisent values-sw600dp/dimens.xml.
+-->
+<resources>
+    <!-- Marges -->
+    <dimen name="margin_screen">20dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_tiny">4dp</dimen>
+
+    <!-- Cartes -->
+    <dimen name="card_radius">14dp</dimen>
+    <dimen name="card_padding">14dp</dimen>
+    <dimen name="cover_size">84dp</dimen>
+
+    <!-- Polaroïds -->
+    <dimen name="polaroid_width">148dp</dimen>
+    <dimen name="polaroid_photo_height">128dp</dimen>
+    <dimen name="polaroid_grid_margin">10dp</dimen>
+    <dimen name="detail_photo_height">240dp</dimen>
+    <dimen name="detail_photo_max_width">300dp</dimen>
+    <dimen name="thumb_size">96dp</dimen>
+
+    <!-- Timeline -->
+    <dimen name="timeline_rail_width">32dp</dimen>
+    <dimen name="timeline_line_width">2dp</dimen>
+    <dimen name="timeline_dot_size">14dp</dimen>
+
+    <!-- Boutons -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="header_button_size">44dp</dimen>
+    <dimen name="tile_icon_size">36dp</dimen>
+
+    <!-- Textes -->
+    <dimen name="text_app_title">36sp</dimen>
+    <dimen name="text_arabic_title">22sp</dimen>
+    <dimen name="text_screen_title">24sp</dimen>
+    <dimen name="text_year">28sp</dimen>
+    <dimen name="text_detail_title">28sp</dimen>
+    <dimen name="text_card_title">18sp</dimen>
+    <dimen name="text_reading">17sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_small">13sp</dimen>
+    <dimen name="text_tiny">12sp</dimen>
+</resources>

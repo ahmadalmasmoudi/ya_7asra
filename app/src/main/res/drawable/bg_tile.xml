@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tuile de navigation de l'accueil. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/paper_dark" />
+            <corners android:radius="18dp" />
+            <stroke android:width="1dp" android:color="@color/beige" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/paper_light" />
+            <corners android:radius="18dp" />
+            <stroke android:width="1dp" android:color="@color/beige" />
+        </shape>
+    </item>
+</selector>

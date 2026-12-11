@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Premier plan de l'icône : un petit carnet brun avec une reliure vert sauge,
+    une étiquette et un cœur terracotta. Remplace le fichier créé par Android Studio.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Couverture -->
+    <path
+        android:fillColor="@color/ink"
+        android:pathData="M40,30h28a4,4 0,0 1,4 4v40a4,4 0,0 1,-4 4h-28a4,4 0,0 1,-4 -4v-40a4,4 0,0 1,4 -4z" />
+    <!-- Reliure -->
+    <path
+        android:fillColor="@color/sage"
+        android:pathData="M36,34a4,4 0,0 1,4 -4h3v48h-3a4,4 0,0 1,-4 -4z" />
+    <!-- Étiquette -->
+    <path
+        android:fillColor="@color/paper_light"
+        android:pathData="M48,38h19v11h-19z" />
+    <path
+        android:fillColor="@color/ink_soft"
+        android:pathData="M51,42h13v1.2h-13zM51,45h9v1.2h-9z" />
+    <!-- Cœur -->
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="50.3"
+        android:translateY="55">
+        <path
+            android:fillColor="@color/terracotta"
+            android:pathData="M12,21.35l-1.45,-1.32C5.4,15.36 2,12.28 2,8.5 2,5.42 4.42,3 7.5,3c1.74,0 3.41,0.81 4.5,2.09C13.09,3.81 14.76,3 16.5,3 19.58,3 22,5.42 22,8.5c0,3.78 -3.4,6.86 -8.55,11.54L12,21.35z" />
+    </group>
+</vector>

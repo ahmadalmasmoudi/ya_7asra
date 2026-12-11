@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Morceau de ruban adhésif semi-transparent posé sur les photos. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/tape" />
+    <corners android:radius="1dp" />
+</shape>

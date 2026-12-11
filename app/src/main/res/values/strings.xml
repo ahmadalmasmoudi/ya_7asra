@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Tous les textes de Ya 7asra (cours, chapitre 3 : res/values/strings.xml).
+    Les phrases nostalgiques sont regroupées par écran.
+-->
+<resources>
+    <string name="app_name">Ya 7asra</string>
+    <string name="app_name_arabic">يا حسرة</string>
+
+    <!-- ========== Accueil ========== -->
+    <string name="home_tagline">Ce carnet ne te demande rien. Il attend seulement que tu reviennes.</string>
+    <string name="owner_unsigned">Appui long ici pour signer ce carnet</string>
+    <string name="owner_format">Le carnet de %1$s</string>
+    <string name="owner_dialog_title">À qui appartient ce carnet ?</string>
+    <string name="owner_hint">Ton prénom</string>
+    <string name="daily_phrase_label">Phrase du jour</string>
+    <string name="btn_write">Écrire un souvenir</string>
+    <string name="tile_timeline">Timeline</string>
+    <string name="tile_timeline_sub">Le fil du temps</string>
+    <string name="tile_core">Souvenirs qui comptent</string>
+    <string name="tile_core_sub">Ceux qui restent</string>
+    <string name="tile_search">Rechercher</string>
+    <string name="tile_search_sub">Retrouver une page</string>
+    <string name="tile_lessons">Leçons</string>
+    <string name="tile_lessons_sub">Ce que j\'ai appris</string>
+    <string name="tile_revisit">Revisiter un souvenir</string>
+    <string name="tile_revisit_sub">Rouvrir une ancienne page, au hasard</string>
+    <string name="recent_title">Pages récentes</string>
+    <string name="empty_memories">Aucune page encore. Le premier souvenir n\'a pas besoin d\'être grand, seulement d\'être le tien.</string>
+    <string name="revisit_none">Tes souvenirs sont encore jeunes. Reviens dans quelque temps : ils t\'attendront.</string>
+
+    <!-- ========== Ajouter / modifier ========== -->
+    <string name="form_title_new">Nouveau souvenir</string>
+    <string name="form_title_edit">Modifier le souvenir</string>
+    <string name="form_intro">Écris-le comme tu t\'en souviens, pas comme il aurait dû être.</string>
+    <string name="label_title">Titre</string>
+    <string name="hint_title">Un mot, une phrase, un lieu…</string>
+    <string name="label_description">Ce qui s\'est passé</string>
+    <string name="hint_description">Raconte ce que la photo ne montre pas…</string>
+    <string name="label_when">Quand ?</string>
+    <string name="cb_unknown_date">Je ne connais pas la date</string>
+    <string name="hint_day">Jour</string>
+    <string name="hint_year">Année</string>
+    <string name="cb_approximate">Date approximative</string>
+    <string name="label_photos">Photos</string>
+    <string name="btn_add_photos">Ajouter des photos</string>
+    <string name="photos_empty">Aucune photo. Une page peut aussi n\'être faite que de mots.</string>
+    <string name="label_emotion">Ce que tu ressentais</string>
+    <string name="label_category">Catégorie</string>
+    <string name="label_tags">Tags</string>
+    <string name="hint_tags">plage, été, cousins</string>
+    <string name="switch_important">Un souvenir qui compte</string>
+    <string name="switch_important_sub">Il rejoindra les souvenirs qui comptent.</string>
+    <string name="btn_save_memory">Garder ce souvenir</string>
+    <string name="toast_saved">Cette page est gardée.</string>
+    <string name="error_title">Donne un titre à ce souvenir, même un seul mot.</string>
+    <string name="error_need_year">Ajoute l\'année pour garder le jour ou le mois, ou coche « Je ne connais pas la date ».</string>
+    <string name="error_year">L\'année doit être comprise entre 1900 et %1$d.</string>
+    <string name="error_day_without_month">Choisis le mois pour garder le jour.</string>
+    <string name="error_day">Ce jour n\'existe pas dans ce mois.</string>
+    <string name="error_future">Ce souvenir ne peut pas encore avoir eu lieu.</string>
+    <string name="error_save">L\'enregistrement a échoué. Réessaie.</string>
+
+    <!-- Dates -->
+    <string name="date_unknown">Date inconnue</string>
+    <string name="date_approx">Vers %1$s</string>
+    <string name="date_on">Le %1$s</string>
+
+    <!-- ========== Consultation d'un souvenir ========== -->
+    <string name="detail_original_label">Ce que j\'avais écrit</string>
+    <string name="detail_no_text">Aucun texte pour cette page. Seulement un titre, et peut-être une image.</string>
+    <string name="detail_written_on">Écrit le %1$s</string>
+    <string name="banner_years_one">Il y a un an. Le monde a un peu changé, et toi aussi.</string>
+    <string name="banner_years_many">Il y a %1$d ans. Le monde a un peu changé, et toi aussi.</string>
+    <string name="banner_written_one">Tu as écrit ces lignes il y a un an. Tu n\'es plus la personne qui les a écrites, mais elle fait toujours partie de ton histoire.</string>
+    <string name="banner_written_many">Tu as écrit ces lignes il y a %1$d ans. Tu n\'es plus la personne qui les a écrites, mais elle fait toujours partie de ton histoire.</string>
+
+    <!-- Réflexions -->
+    <string name="reflections_title">Relu plus tard</string>
+    <string name="reflections_note">Le texte d\'origine reste intact. Ce que tu écris ici s\'ajoute, comme une note dans la marge.</string>
+    <string name="reflections_empty">Pas encore de réflexion. Peut-être qu\'un jour tu liras cette page autrement.</string>
+    <string name="hint_reflection">Ce que tu comprends aujourd\'hui…</string>
+    <string name="btn_add_reflection">Ajouter cette réflexion</string>
+    <string name="toast_reflection_saved">Ta réflexion s\'ajoute en marge.</string>
+
+    <!-- Leçons liées à un souvenir -->
+    <string name="lessons_from_memory_title">Ce que cette page m\'a appris</string>
+    <string name="hint_lesson">Une leçon, une pensée à garder…</string>
+    <string name="btn_add_lesson">Garder cette leçon</string>
+    <string name="toast_lesson_saved">Cette leçon est gardée.</string>
+    <string name="error_empty_text">Écris quelques mots avant d\'enregistrer.</string>
+
+    <!-- Suppression -->
+    <string name="delete_title">Supprimer ce souvenir ?</string>
+    <string name="delete_message">Ce souvenir et ses réflexions quitteront ce carnet. Les leçons qu\'il t\'a laissées resteront.</string>
+    <string name="delete_confirm">Supprimer</string>
+    <string name="toast_deleted">Le souvenir a quitté le carnet.</string>
+    <string name="delete_reflection_title">Effacer cette réflexion ?</string>
+    <string name="delete_lesson_title">Effacer cette leçon ?</string>
+    <string name="delete_small_message">Elle disparaîtra de ce carnet.</string>
+    <string name="erase">Effacer</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+
+    <!-- ========== Timeline ========== -->
+    <string name="timeline_title">Timeline</string>
+    <string name="timeline_intro">Mis bout à bout, les jours ordinaires finissent par dessiner quelqu\'un.</string>
+    <string name="order_old_first">Des plus anciens aux plus récents</string>
+    <string name="order_new_first">Des plus récents aux plus anciens</string>
+    <string name="timeline_unknown_title">Quelque part dans le temps</string>
+    <string name="timeline_unknown_phrase">Ces moments n\'ont pas de date, mais ils ont une place.</string>
+    <string name="count_one">1 souvenir</string>
+    <string name="count_many">%1$d souvenirs</string>
+
+    <!-- ========== Souvenirs qui comptent ========== -->
+    <string name="core_title">Les souvenirs qui comptent</string>
+    <string name="core_intro">Ceux qui, sans prévenir, sont devenus une partie de toi.</string>
+    <string name="core_empty">Aucun souvenir ici pour l\'instant. Active « Un souvenir qui compte » en écrivant une page pour la retrouver ici.</string>
+
+    <!-- ========== Recherche ========== -->
+    <string name="search_title">Rechercher</string>
+    <string name="search_intro">Parfois, un seul mot suffit pour retrouver toute une journée.</string>
+    <string name="hint_search">Un mot, un lieu, un prénom…</string>
+    <string name="btn_show_filters">Afficher les filtres</string>
+    <string name="btn_hide_filters">Masquer les filtres</string>
+    <string name="label_period">Période</string>
+    <string name="hint_year_from">De (année)</string>
+    <string name="hint_year_to">À (année)</string>
+    <string name="cb_only_important">Seulement les souvenirs qui comptent</string>
+    <string name="btn_reset_filters">Effacer les filtres</string>
+    <string name="result_one">1 souvenir trouvé</string>
+    <string name="result_many">%1$d souvenirs trouvés</string>
+    <string name="search_no_result">Rien ici. Certains souvenirs se cachent sous d\'autres mots.</string>
+
+    <!-- ========== Leçons ========== -->
+    <string name="lessons_title">Leçons</string>
+    <string name="lessons_intro">Ce que la vie m\'a appris, parfois lentement.</string>
+    <string name="lessons_empty">Certaines leçons arrivent des années après l\'événement. Celles-ci peuvent attendre.</string>
+    <string name="lesson_from">Tirée de « %1$s »</string>
+    <string name="lesson_free">Pensée libre</string>
+
+    <!-- Descriptions pour l'accessibilité -->
+    <string name="cd_back">Retour</string>
+    <string name="cd_edit">Modifier</string>
+    <string name="cd_delete">Supprimer</string>
+    <string name="cd_remove_photo">Retirer cette photo</string>
+    <string name="cd_important">Souvenir qui compte</string>
+    <string name="cd_order">Inverser l\'ordre</string>
+    <string name="cd_photo">Photo du souvenir</string>
+
+    <!-- ========== Catégories ========== -->
+    <string name="category_family">Famille</string>
+    <string name="category_friends">Amis</string>
+    <string name="category_studies">Études</string>
+    <string name="category_travel">Voyage</string>
+    <string name="category_childhood">Enfance</string>
+    <string name="category_ordinary">Moments ordinaires</string>
+    <string name="category_experiences">Expériences</string>
+    <string name="category_other">Autres</string>
+
+    <string-array name="categories">
+        <item>@string/category_family</item>
+        <item>@string/category_friends</item>
+        <item>@string/category_studies</item>
+        <item>@string/category_travel</item>
+        <item>@string/category_childhood</item>
+        <item>@string/category_ordinary</item>
+        <item>@string/category_experiences</item>
+        <item>@string/category_other</item>
+    </string-array>
+
+    <string-array name="categories_filter">
+        <item>Toutes les catégories</item>
+        <item>@string/category_family</item>
+        <item>@string/category_friends</item>
+        <item>@string/category_studies</item>
+        <item>@string/category_travel</item>
+        <item>@string/category_childhood</item>
+        <item>@string/category_ordinary</item>
+        <item>@string/category_experiences</item>
+        <item>@string/category_other</item>
+    </string-array>
+
+    <!-- ========== Émotions (aucun score, aucun classement) ========== -->
+    <string name="emotion_joy">Joie</string>
+    <string name="emotion_nostalgia">Nostalgie</string>
+    <string name="emotion_gratitude">Gratitude</string>
+    <string name="emotion_sadness">Tristesse</string>
+    <string name="emotion_serenity">Sérénité</string>
+    <string name="emotion_surprise">Surprise</string>
+    <string name="emotion_mixed">Mélange d\'émotions</string>
+
+    <string-array name="emotions_filter">
+        <item>Toutes les émotions</item>
+        <item>@string/emotion_joy</item>
+        <item>@string/emotion_nostalgia</item>
+        <item>@string/emotion_gratitude</item>
+        <item>@string/emotion_sadness</item>
+        <item>@string/emotion_serenity</item>
+        <item>@string/emotion_surprise</item>
+        <item>@string/emotion_mixed</item>
+    </string-array>
+
+    <!-- ========== Mois ========== -->
+    <!-- La position dans cette liste est le numéro du mois : 0 = inconnu, 1 = janvier… -->
+    <string-array name="months_with_none">
+        <item>— Mois —</item>
+        <item>janvier</item>
+        <item>février</item>
+        <item>mars</item>
+        <item>avril</item>
+        <item>mai</item>
+        <item>juin</item>
+        <item>juillet</item>
+        <item>août</item>
+        <item>septembre</item>
+        <item>octobre</item>
+        <item>novembre</item>
+        <item>décembre</item>
+    </string-array>
+
+    <string-array name="month_names">
+        <item>janvier</item>
+        <item>février</item>
+        <item>mars</item>
+        <item>avril</item>
+        <item>mai</item>
+        <item>juin</item>
+        <item>juillet</item>
+        <item>août</item>
+        <item>septembre</item>
+        <item>octobre</item>
+        <item>novembre</item>
+        <item>décembre</item>
+    </string-array>
+
+    <!-- ========== Phrase du jour (accueil) ========== -->
+    <string-array name="daily_phrases">
+        <item>Un jour, aujourd\'hui ne sera plus aujourd\'hui. Garde-en une trace.</item>
+        <item>Certains instants disparaissent du calendrier, mais jamais complètement de nous.</item>
+        <item>Le temps avance, mais certaines histoires méritent de rester.</item>
+        <item>Tu n\'as pas besoin d\'un événement extraordinaire pour écrire. Parfois, les instants les plus simples deviennent les plus précieux.</item>
+        <item>Tu n\'es plus la personne qui a écrit ces lignes, mais elle fait toujours partie de ton histoire.</item>
+        <item>Les souvenirs ne changent pas le passé, mais ils nous permettent de le comprendre autrement.</item>
+        <item>Un jour, ce que tu vis aujourd\'hui sera peut-être un souvenir que tu voudras retrouver.</item>
+        <item>Il y a des choses que le temps nous fait oublier, et d\'autres qu\'il nous apprend à comprendre.</item>
+        <item>On ne réalise pas toujours que l\'on vit un souvenir pendant qu\'il se construit.</item>
+        <item>Peut-être que ce jour n\'avait rien d\'extraordinaire. Peut-être que c\'est justement pour cela qu\'il mérite une page.</item>
+        <item>Le passé ne revient pas, mais certaines pages nous permettent de le relire avec un regard nouveau.</item>
+        <item>Nous avons parfois oublié les détails, mais une phrase, une photo ou une date peut ouvrir une porte que nous pensions fermée.</item>
+    </string-array>
+</resources>

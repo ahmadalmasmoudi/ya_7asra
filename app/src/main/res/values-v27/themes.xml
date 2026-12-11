@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    À partir d'Android 8.1 (API 27), la barre de navigation peut être claire avec des icônes sombres.
+    Ce fichier remplace Theme.Ya7asra sur ces versions uniquement.
+-->
+<resources>
+    <style name="Theme.Ya7asra" parent="Base.Theme.Ya7asra">
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Thème de l'application (cours, chapitre 3 : un thème s'applique à toute l'application
+    dans AndroidManifest.xml avec android:theme).
+-->
+<resources>
+    <style name="Base.Theme.Ya7asra" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Palette globale -->
+        <item name="colorPrimary">@color/sage</item>
+        <item name="colorPrimaryDark">@color/paper</item>
+        <item name="colorAccent">@color/sage_dark</item>
+        <item name="colorControlNormal">@color/ink_soft</item>
+        <item name="colorControlActivated">@color/sage_dark</item>
+
+        <!-- Fond de papier pour toutes les fenêtres -->
+        <item name="android:windowBackground">@color/paper</item>
+
+        <!-- Couleurs du texte par défaut -->
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_soft</item>
+        <item name="android:textColorHint">@color/ink_hint</item>
+
+        <!-- Barres du système : barre d'état crème avec icônes sombres -->
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+
+        <!-- Transitions et boîtes de dialogue -->
+        <item name="android:windowAnimationStyle">@style/Ya7asra.WindowAnimation</item>
+        <item name="alertDialogTheme">@style/Ya7asra.Dialog</item>
+    </style>
+
+    <style name="Theme.Ya7asra" parent="Base.Theme.Ya7asra" />
+</resources>
